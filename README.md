@@ -1,4 +1,4 @@
-# IntraCore AI
+# IntraCore
 
 ### Your AI. Your data. Your machine. Your rules.
 
